@@ -10,7 +10,7 @@ Bản phát hành dành cho người dùng phổ thông là **một file cài đ
 
 Bộ cài chứa Python runtime, toàn bộ thư viện ứng dụng, Tesseract OCR và model tiếng Việt/Anh/OSD. Dữ liệu địa giới công khai được đóng gói để lần đầu sử dụng không phải chờ tải crosswalk. XLSX/PDF của người dùng không nằm trong bộ cài và vẫn được xử lý local. **Lưu ý Windows Closed Beta 0.2.0:** build script hiện khóa Tesseract Windows 5.5.3.20260724 theo SHA-256; upstream đã có core 5.5.5 với các bản vá bảo mật. Trước khi phát hành rộng hơn, cần qualify bản Windows 5.5.5+ và chạy lại OCR regression (xem `docs/PRODUCTION_READINESS.md`).
 
-**Trạng thái build:** mã nguồn và pipeline tạo installer đã được chuẩn bị trong `packaging/windows/` và `.github/workflows/windows-release.yml`. Môi trường phát triển hiện tại là Linux nên chưa thể biên dịch Windows Setup.exe tại đây; cần chạy workflow trên Windows GitHub runner để tạo artifact cài đặt cuối cùng.
+**Trạng thái build:** mã nguồn và pipeline tạo installer nằm trong `packaging/windows/` và `.github/workflows/windows-release.yml`. Mở tab **Actions** → **Closed Beta Windows x64 Installer** → **Run workflow** để build trên Windows x64 runner. Workflow chạy test, đóng gói Setup.exe, tạo SHA-256 và lưu artifact trong 30 ngày. Vì repository đang Public, mã nguồn, lịch sử Actions, log và artifact có thể được người khác xem/tải; không đưa dữ liệu khách hàng hoặc tài liệu nội bộ lên đây.
 
 ### Chạy từ source (chỉ dành cho lập trình viên)
 
