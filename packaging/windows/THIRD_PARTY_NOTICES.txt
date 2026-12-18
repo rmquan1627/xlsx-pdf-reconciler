@@ -1,0 +1,26 @@
+XLSX-PDF Reconciler — third-party notices
+
+Tesseract OCR
+- Upstream: https://github.com/tesseract-ocr/tesseract
+- Windows binary distribution: UB Mannheim / Tesseract upstream release
+- License: Apache License 2.0
+- Bundled language data: tessdata_fast (eng, vie, osd), Apache License 2.0
+- The build script downloads the Tesseract 5.5.3.20260724 x64 installer and verifies SHA-256 before use.
+
+PyInstaller
+- https://pyinstaller.org/
+- License: GPLv2 with bootloader exception. See upstream license and packaging documentation.
+
+Python
+- https://www.python.org/
+- Python runtime is distributed under the Python Software Foundation License; the build contains the runtime files supplied by the selected CPython distribution/PyInstaller bundle.
+
+Other Python dependencies
+- Streamlit, pandas, NumPy, openpyxl, PyMuPDF, pdfplumber, RapidFuzz, pytesseract, Pillow, OpenCV and transitive dependencies retain their respective upstream licenses. Keep their license/metadata files collected by PyInstaller in the installed distribution.
+
+Administrative crosswalk
+- Source: https://github.com/HuyChuong/vietnam-administrative-units
+- Crosswalk data license documented by upstream: CC BY 4.0.
+- The public reference CSV is bundled into the installer; customer XLSX/PDF files are never included.
+
+Before commercial redistribution, review all dependency licenses and include the full applicable license texts in the release package.

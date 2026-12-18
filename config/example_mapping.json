@@ -1,0 +1,43 @@
+{
+  "profile_name": "customer_vs_energy_facility_lists",
+  "mapping_status": "candidate_unconfirmed",
+  "excel": {
+    "sheet_name": "Khách hàng",
+    "header_row": 1,
+    "candidate_primary_key_column": "Tên khách hàng",
+    "candidate_address_column": "Địa chỉ",
+    "candidate_industry_column": "Ngành kinh doanh"
+  },
+  "pdf": {
+    "candidate_name_headers": [
+      "Tên cơ sở",
+      "Tên đơn vị",
+      "Tên doanh nghiệp"
+    ],
+    "candidate_address_headers": ["Địa chỉ"],
+    "ocr_page_policy": "page_text_evidence_requires_review_until_row_column_association_is_confirmed"
+  },
+  "matching": {
+    "primary_key_strategy": "exact_normalized_only",
+    "fuzzy_matching": "suggestions_only",
+    "fuzzy_score_cutoff": null,
+    "numeric_tolerances": {},
+    "cross_pdf_scope": "all_uploaded_pdfs_pending_business_confirmation",
+    "compare_address_by_default": false
+  },
+  "not_mapped": [
+    "energy_consumption",
+    "energy_toe",
+    "contact_person",
+    "phone",
+    "email",
+    "last_contact_date",
+    "latest_discussion"
+  ],
+  "notes": [
+    "No tax code or other confirmed unique identifier is present in the inspected workbook.",
+    "The Excel export contains rows with blank customer names; preserve them for review.",
+    "Industry labels look conceptually related but are not confirmed as equivalent fields.",
+    "No numeric tolerance is configured because no corresponding numeric field exists in the XLSX sample."
+  ]
+}

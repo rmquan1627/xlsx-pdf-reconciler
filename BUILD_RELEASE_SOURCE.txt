@@ -1,0 +1,31 @@
+XLSX-PDF RECONCILER — CLOSED BETA RELEASE SOURCE 0.2.0
+
+Channel: CLOSED_BETA
+Authoritative version: VERSION (0.2.0)
+Release target: Windows 10/11 x64 ONLY
+
+This archive is the maintainer/release source and Windows x64 build pipeline.
+It is NOT the final end-user Setup.exe.
+
+Expected end-user installer:
+dist/installer/XLSX-PDF-Reconciler-Closed-Beta-Setup-0.2.0.exe
+
+Build the installer on Windows x64 with Python 3.12 x64 and Inno Setup 6:
+packaging/windows/build_windows.ps1
+
+Or push this source tree to the maintainer-controlled private GitHub repository
+and run the Windows-only workflow:
+.github/workflows/windows-release.yml
+
+The workflow runs only on windows-latest x64 and uploads the installer plus
+its SHA-256 sidecar. A tag v0.2.0 also creates a GitHub prerelease. Do not
+hand the installer to testers until clean Windows 10/11 install, OCR and
+upgrade checks pass.
+
+Why this archive contains no Setup.exe:
+PyInstaller is not a cross-compiler. This build session ran on Linux, so the
+Windows application must be produced on a Windows runner. No actual Windows
+runner or connected repository was available in this session.
+
+End users receiving the final Setup.exe do NOT need Python, pip, Streamlit or
+Tesseract installed separately.

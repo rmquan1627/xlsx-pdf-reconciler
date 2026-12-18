@@ -1,0 +1,11 @@
+XLSX-PDF RECONCILER — CLOSED BETA 0.2.0
+
+TARGET: Windows 10/11 x64 ONLY.
+
+END USERS: install the generated file from:
+dist/installer/XLSX-PDF-Reconciler-Closed-Beta-Setup-0.2.0.exe
+Do not use RUN_APP.bat for normal use.
+
+DEVELOPERS: see README.md and docs/CLOSED_BETA_RELEASE.md.
+RUN_APP.bat is source/development mode and requires Python plus a local
+Tesseract installation for scanned PDFs.

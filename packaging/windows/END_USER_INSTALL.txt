@@ -1,0 +1,16 @@
+XLSX-PDF RECONCILER — CLOSED BETA 0.2.0
+
+SUPPORTED PLATFORM: Windows 10/11 x64 only.
+
+1. Run XLSX-PDF-Reconciler-Closed-Beta-Setup-0.2.0.exe.
+2. Follow the installer steps. A desktop shortcut can be selected during setup.
+3. Open XLSX-PDF Reconciler Closed Beta from the Start Menu or Desktop.
+4. Upload one XLSX and the local PDF lists, confirm the company-name/address columns, and start reconciliation.
+
+No Python, pip, Streamlit or separate Tesseract installation is required after a successfully built installer is installed.
+
+Your original XLSX/PDF files are processed locally. Result workbooks are created as new files; source files are not overwritten.
+
+Closed Beta note: some OCR/table layouts and ambiguous old administrative addresses may require review. Do not treat unresolved/OCR-low-confidence rows as confirmed matches. This beta is for controlled testing with documents approved for the test.
+
+Application data is stored under %LOCALAPPDATA%\XLSX-PDF Reconciler and is preserved during ordinary upgrades.
